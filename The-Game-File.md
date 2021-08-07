@@ -43,7 +43,7 @@ ___
 ### "assets"
 Array of object file locations. (Props inside your game world not java objects)<br>
 Optionally, you can define a directory to load all files inside it.<br>
-Not handled by the engine. You need to add paths automatically.
+Not handled by the engine. You need to add paths mannually.
 ___
 ### "hashes"
 Added automatically.<br>
