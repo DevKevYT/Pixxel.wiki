@@ -1,3 +1,6 @@
+The game.json file is the most important file of your, well, game.
+It holds information where your assets and objects are located in your file system. It also manages some saved data of your player like inventory etc.
+***
 This file is a simple json.<br>
 You can find and edit this file in the following path:
 > /android/assets/local/game.json
