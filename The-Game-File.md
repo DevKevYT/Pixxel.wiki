@@ -1,4 +1,3 @@
-# The Game File
 This file is a simple json.<br>
 You can find and edit this file in the following path:
 > /android/assets/local/game.json
