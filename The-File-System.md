@@ -10,7 +10,8 @@ to make everything work:
 
 Every file that is needed for the game will be located
 in the */android/assets/ folder.<br>
+
 Every file which needs to get modified or overwritten
-during the program's runtime is located in /local/.
+during the program's runtime is located in /local/.<br>
 Textures and static recources can be located anywhere inside the assets folder.
 
