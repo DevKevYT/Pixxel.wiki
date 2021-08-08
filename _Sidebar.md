@@ -20,4 +20,4 @@
   * Syntax
   * Command line
   * Where to use the script
-  * Creating custom own commands
+  * Creating custom commands
