@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/DevKevYT/Pixxel/wiki)
 * Getting Started
   * Opening the project
   * Android SDK
