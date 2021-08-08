@@ -12,7 +12,7 @@
   * Creating Behaviors
   * Behavior Examples
 * File system
-  * The Game file
+  * [The Game file](https://github.com/DevKevYT/Pixxel/wiki/The-Game-File)
   * World files
   * Object files
   * UI files
