@@ -13,7 +13,7 @@ or look at some examples under
 Example:
 ```json
 {
-"scl": :0.02,
+"scl": 0.02,
 "sizeX":5,
 "sizeY":5,
 "viewport":{
