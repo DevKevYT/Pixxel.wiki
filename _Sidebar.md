@@ -14,7 +14,7 @@
 * [File system](https://github.com/DevKevYT/Pixxel/wiki/The-File-System)
   * [The Game file](https://github.com/DevKevYT/Pixxel/wiki/The-Game-File)
   * [World files](https://github.com/DevKevYT/Pixxel/wiki/World-Files)
-  * Object files
+  * [Object files](https://github.com/DevKevYT/Pixxel/wiki/Object-Files)
   * UI files
 * Script
   * Syntax
